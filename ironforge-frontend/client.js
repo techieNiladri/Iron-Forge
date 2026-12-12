@@ -152,6 +152,6 @@ async function initialize(){
     const{data,error}=await client.auth.getSession();if(error)throw error;showSession(data.session);
     // Callback tokens were consumed by the SDK; remove them from browser history.
     if(location.hash.includes('access_token')||location.hash.includes('error'))history.replaceState(null,'',location.pathname);
-  }catch{message('app-message','Iron Forge could not start. Please refresh and try again.');}
+  }catch{message('app-message','Iron-Forge could not start. Please refresh and try again.');}
 }
 initialize();
